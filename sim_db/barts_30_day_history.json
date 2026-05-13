@@ -1,0 +1,302 @@
+[
+    {
+        "date": "2026-03-16",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 0,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-17",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 1,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-18",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 2,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-19",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 3,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-20",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 4,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-21",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 5,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-22",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 6,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-23",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 0,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-24",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 1,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-25",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 2,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-26",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 3,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-27",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 4,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-28",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 5,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-29",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 6,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-30",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 0,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-03-31",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 1,
+        "month": 3,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-01",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 2,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-02",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 3,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-03",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 4,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-04",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 5,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-05",
+        "Surgery": 120,
+        "General_Medicine": 280,
+        "Emergency": 75,
+        "ICU": 45,
+        "day_of_week": 6,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-06",
+        "Surgery": 122,
+        "General_Medicine": 285,
+        "Emergency": 76,
+        "ICU": 45,
+        "day_of_week": 0,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-07",
+        "Surgery": 124,
+        "General_Medicine": 291,
+        "Emergency": 78,
+        "ICU": 46,
+        "day_of_week": 1,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-08",
+        "Surgery": 127,
+        "General_Medicine": 296,
+        "Emergency": 79,
+        "ICU": 47,
+        "day_of_week": 2,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-09",
+        "Surgery": 129,
+        "General_Medicine": 302,
+        "Emergency": 81,
+        "ICU": 48,
+        "day_of_week": 3,
+        "month": 4,
+        "scheduled_procedures": 12
+    },
+    {
+        "date": "2026-04-10",
+        "Surgery": 132,
+        "General_Medicine": 308,
+        "Emergency": 82,
+        "ICU": 49,
+        "day_of_week": 4,
+        "month": 4,
+        "scheduled_procedures": 13
+    },
+    {
+        "date": "2026-04-11",
+        "Surgery": 134,
+        "General_Medicine": 313,
+        "Emergency": 84,
+        "ICU": 50,
+        "day_of_week": 5,
+        "month": 4,
+        "scheduled_procedures": 13
+    },
+    {
+        "date": "2026-04-12",
+        "Surgery": 136,
+        "General_Medicine": 319,
+        "Emergency": 85,
+        "ICU": 51,
+        "day_of_week": 6,
+        "month": 4,
+        "scheduled_procedures": 13
+    },
+    {
+        "date": "2026-04-13",
+        "Surgery": 139,
+        "General_Medicine": 324,
+        "Emergency": 87,
+        "ICU": 52,
+        "day_of_week": 0,
+        "month": 4,
+        "scheduled_procedures": 13
+    },
+    {
+        "date": "2026-04-14",
+        "Surgery": 141,
+        "General_Medicine": 330,
+        "Emergency": 88,
+        "ICU": 53,
+        "day_of_week": 1,
+        "month": 4,
+        "scheduled_procedures": 14
+    }
+]
